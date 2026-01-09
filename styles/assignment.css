@@ -309,6 +309,84 @@ nav .menu{
          line-height: 20px;
          color:#001931;
        }
+       #think{
+         max-width: 1600px;
+         margin: 0 auto;
+         padding: 120px;
+       }
+       #think .think-container{
+         width: 1360px;
+         height: 384px;
+         background-color: #f7f6f2;
+         border-radius: 12px;
+         gap: 24px;
+         
+         padding: 80px 40px 80px 40px;
+         
+         
+       }
+       #think .think-container .header{
+         width: 1280px;
+         height: 112px;
+         gap: 16px;
+         align-items: center;
+         justify-content: center;
+       }
+        #think .think-container .header h2{
+         height: 48px;
+         font-size: 40px;
+         font-weight: bold;
+         color: #001931;
+         text-align: center;
+        }
+        #think .think-container .header p{
+         height: 48px;
+         font-size: 16px;
+         font-weight: normal;
+         line-height: 24px;
+         color: #627382;
+         text-align: center;
+        }
+        #think .think-container .extra{
+         width: 1280px;
+         height: 88px;
+         gap: 16px;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         text-align: center;
+         padding-top: 24px;
+         
+        }
+         #think .think-container .extra .btn{
+            width: 194px;
+            height: 52px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            padding: 12px 16px 12px 16px;
+            border-radius: 4px;
+            box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.15);
+            background-color: #30B868;
+            align-items: center;
+            justify-content: center;
+         }
+         #think .think-container .extra .btn span{
+            width: 132px;
+            height: 19px;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 19px;
+            /* align-items: center; */
+            text-align:center;
+         }
+          #think .think-container .extra p{
+            height: 20px;
+            font-size: 16px;
+            line-height: 20px;
+            color: #627382;
+          }
 
 
    
