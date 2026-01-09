@@ -75,6 +75,18 @@ nav .menu{
     color: #30B868;
     
   }
+  #banner .frame .frame-1 button img{
+    width: 16px;
+    height: 16px;
+    opacity: 100%;
+    border-radius: 8px;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+    /* padding: 9.5px 12px; */
+    margin: 0 auto;
+    
+  }
   
    #banner .frame .frame-1 .hero-title{
       max-width: 770px;
@@ -139,6 +151,7 @@ nav .menu{
       border-color: #FFFFFF;
       text-align: right;
     }
+     
     #apps{
     width: 100%;
     display: flex;
@@ -411,6 +424,7 @@ nav .menu{
             height: 64px;
             display: flex;
             justify-content: space-between;
+            margin: 0 auto;
           }
           #last .description{
             width: 350px;
