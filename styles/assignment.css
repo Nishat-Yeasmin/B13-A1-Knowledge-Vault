@@ -54,7 +54,7 @@ nav .menu{
    
  }
  #banner .frame{
-    max-width: 1368px;
+    /* max-width: 1368px; */
     gap: 32px;
     justify-content:center;
     align-items: center;
@@ -65,15 +65,18 @@ nav .menu{
  .frame{
    text-align: center;
  }
+  
   #banner .frame .frame-1 button{
-    padding: 8px 12px 8px 12px;
+    padding: 8px 16px;
+    margin-left: 40%;
     border-radius: 1000px;
     gap: 6px;
-    /* background: rgba(255, 255, 255, 1); */
+    background: rgba(255, 255, 255, 1);
+    display: flex;
+    border: none;
     align-items: center;
     justify-content: center;
     color: #30B868;
-    
   }
   #banner .frame .frame-1 button img{
     width: 16px;
@@ -89,7 +92,7 @@ nav .menu{
   }
   
    #banner .frame .frame-1 .hero-title{
-      max-width: 770px;
+      /* max-width: 770px; */
       font-size: 72px;
       font-weight: 700;
       line-height: 84px;
@@ -100,7 +103,7 @@ nav .menu{
 
    }
    #banner .frame .frame-1 .hero-title .color-green{
-       max-width: 770px;
+       /* max-width: 770px; */
       font-size: 72px;
       font-weight: 700;
       line-height: 84px;
@@ -120,17 +123,27 @@ nav .menu{
      
       color: #ffffff;
     }
+    .frame-2{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
     #banner .frame .frame-2 .btn-1{
-      max-width: 271px;
+      /* max-width: 200px; */
       color: #FFFFFF;
       background-color: #30B868;
       border-radius: 4px;
       font-size: 16px;
+      gap: 10px;
       font-weight: 600px;
       line-height: 19px;
       text-align: left;
-      padding: 16.5px 46px 16.5px 16px;
+      display: flex;
+      align-items: center;
+      padding: 16.5px 10px 16.5px 16px;
+      border: none;
       border-color: none;
+      /* margin: 0,auto; */
       
     }
      #banner .frame .frame-2 .btn-1 img{
@@ -140,9 +153,11 @@ nav .menu{
      }
 
      #banner .frame .frame-2 .btn-2{
-      max-width: 198px;
+      /* max-width: 198px; */
       height: 52px;
       gap: 10px;
+      display: flex;
+      align-items: center;
       padding: 12px 16px;
       border-radius: 4px;
       box-sizing: border-box;
@@ -151,7 +166,9 @@ nav .menu{
       border-color: #FFFFFF;
       text-align: right;
     }
-     
+     button:hover{
+      cursor: pointer;
+     }
     #apps{
     width: 100%;
     display: flex;
@@ -160,7 +177,7 @@ nav .menu{
     background-size: cover;
     }
     #apps .apps-heading{
-      max-width: 1360px;
+      /* max-width: 1360px; */
       gap: 16px;
       align-items: center;
       flex-direction: column;
@@ -190,10 +207,10 @@ nav .menu{
       display: flex;
       gap: 24px;
       height: 300px;
-      width: 1360px;
+      /* width: 1360px; */
     }
     #apps .apps-box .box-card{
-      width: 322px;
+      width: 100%;
       height: 300px;
       border-radius: 8px;
       box-shadow: 0px 0px 8px 0px;
@@ -221,7 +238,7 @@ nav .menu{
 
      }
      #apps .apps-box .box-card h3{
-      width: 274px;
+      /* width: 274px; */
       height: 29px;
       font-size: 24px;
       font-weight: 600px;
@@ -231,7 +248,7 @@ nav .menu{
       padding: 16px 24px 16px 24px;
      }
      #apps .apps-box .box-card p{
-      width: 274px;
+      /* width: 274px; */
       height: 40px;
       font-size: 16px;
       line-height: 20px;
@@ -246,7 +263,7 @@ nav .menu{
       margin: 0 auto;
      }
      #main{
-          width: 1600px;
+          /* width: 1600px; */
           height: 840px;
           display: flex;
           align-items: center;
@@ -255,26 +272,26 @@ nav .menu{
           margin: 0 auto;
      }
      #main .main-container{
-      width: 1360px;
+      /* width: 1360px; */
       height: 600px;
       display: flex;
       align-items: center;
       gap: 60px;
      }
      #main .main-container .image{
-      width: 600px;
+      /* width: 600px; */
       height: 600px;
       
      }
      #main .main-container .main-section{
-      width: 700px;
+      /* width: 700px; */
       height: 396px;
       padding-top: 102px;
       padding-bottom: 102px;
       margin: 0 auto;
      }
      #main .main-header{
-            width: 700px;
+            /* width: 700px; */
             height: 228px;
             gap: 16px;
             padding-bottom: 40px;
@@ -296,19 +313,21 @@ nav .menu{
       color: #001931;
      }
       #main .main-header p{
-         height: 60px;
+         height: 100px;
          color: #627382;
          font-size: 16px;
-         font-weight: 400px;
+         font-weight: 200px;
          line-height: 20px;
          text-align: left;
-         margin: 0 auto;
+         padding-bottom: 100px;
+         margin: 50px 10px;
          
       }
       #main .list{
-         width: 700px;
+         /* width: 700px; */
          height: 128px;
          gap: 16px;
+         margin-top: 50px;
       }
       #main .list .text{
          height: 20px;
@@ -330,12 +349,12 @@ nav .menu{
          color:#001931;
        }
        #think{
-         max-width: 1600px;
+         /* max-width: 1600px; */
          margin: 0 auto;
          padding: 120px;
        }
        #think .think-container{
-         width: 1360px;
+         /* width: 1360px; */
          height: 384px;
          background-color: #f7f6f2;
          border-radius: 12px;
@@ -346,7 +365,7 @@ nav .menu{
          
        }
        #think .think-container .header{
-         width: 1280px;
+         /* width: 1280px; */
          height: 112px;
          gap: 16px;
          align-items: center;
@@ -368,7 +387,7 @@ nav .menu{
          text-align: center;
         }
         #think .think-container .extra{
-         width: 1280px;
+         /* width: 1280px; */
          height: 88px;
          gap: 16px;
          display: flex;
@@ -379,7 +398,7 @@ nav .menu{
          
         }
          #think .think-container .extra .btn{
-            width: 200px;
+            /* width: 200px; */
             height: 52px;
             display: flex;
             flex-direction: row;
@@ -392,7 +411,7 @@ nav .menu{
             justify-content: center;
          }
          #think .think-container .extra .btn span{
-            width: 132px;
+            /* width: 132px; */
             height: 19px;
             color: white;
             font-size: 16px;
@@ -408,35 +427,35 @@ nav .menu{
             color: #627382;
           }
           #last{
-            width: 1600px;
+            /* width: 100%; */
             height: 348px;
             gap: 80px;
             padding: 120px 120px 30px 120px;
             background-color: #001931;
             margin: 0 auto;
-            /* justify-content: center; */
-            /* align-items: center; */
-            width: 100%;
+            justify-content: center;
+            align-items: center;
+            /* width: 100%; */
           }
      
           #last .content{
-            width: 1360px;
+            /* width: 1360px; */
             height: 64px;
             display: flex;
             justify-content: space-between;
             margin: 0 auto;
           }
           #last .description{
-            width: 350px;
+            /* width: 350px; */
             height: 60px;
             gap: 16;
           }
           #last .content .social{
-            width: 220px;
+            /* width: 220px; */
             height: 64px;
           }
           #last .content .social p{
-            width: 113px;
+            /* width: 113px; */
             height: 28px;
             color: #FFFFFF;
             font-size: 20px;
@@ -466,7 +485,7 @@ nav .menu{
             border-radius: 50%;
            }
            #last .foot{
-            width: 1360px;
+            /* width: 1360px; */
             height: 54px;
             gap: 30px;
             padding-top: 80px;
@@ -475,7 +494,7 @@ nav .menu{
             opacity: 20%;
            }
            #last .foot .copyright{
-            width: 1360px;
+            /* width: 1360px; */
             height: 24px;
             color: rgba(250, 250, 250, 1);
             line-height: 24px;
